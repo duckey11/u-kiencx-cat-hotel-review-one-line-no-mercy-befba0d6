@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "Four stars: warm bed, punctual room service, but the staff keeps "
-    "putting a lid on my emergency water supply."
+    "capping my emergency water supply."
 )
 
 
